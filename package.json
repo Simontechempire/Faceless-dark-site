@@ -1,0 +1,17 @@
+{
+  "name": "dark site site",
+  "version": "2.0.0",
+  "description": "FACELESS dark site",
+  "main": "app.py",
+  "scripts": {
+    "start": "main.py",
+    "dev": "flask --app app run --debug --port 5000",
+    "install": "pip install -r requirements.txt"
+  },
+  "keywords": [" faceless dark site"],
+  "author": "FACELESS",
+  "license": "MIT",
+  "engines": {
+    "python": ">=3.9"
+  }
+}
