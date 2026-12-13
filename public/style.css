@@ -1,0 +1,89 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Courier New', monospace;
+  background: #06060a;
+  color: #d5d5e0;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(120,0,180,.25), transparent 45%),
+    radial-gradient(circle at 80% 90%, rgba(0,120,255,.20), transparent 40%);
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px 20px;
+  border-bottom: 1px solid #1a1a26;
+}
+header h1 {
+  font-size: 28px;
+  letter-spacing: 3px;
+  color: #ff3b6f;
+  text-shadow: 0 0 20px rgba(255,59,111,.6);
+}
+header h1 span { color: #8a5cff; text-shadow: 0 0 20px rgba(138,92,255,.6); }
+.tag { color: #6a6a80; margin-top: 8px; font-size: 13px; letter-spacing: 1px; }
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  gap: 20px;
+}
+
+.card {
+  background: #0d0d16;
+  border: 1px solid #20202e;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 0 40px rgba(138,92,255,.05);
+}
+.card h2 {
+  font-size: 13px;
+  letter-spacing: 2px;
+  color: #8a5cff;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #06060a;
+  border: 1px solid #262636;
+  color: #d5d5e0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+input:focus, select:focus { border-color: #ff3b6f; }
+
+button {
+  background: linear-gradient(90deg, #ff3b6f, #8a5cff);
+  border: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  color: #fff;
+  transition: transform .15s, filter .15s;
+}
+button:hover { transform: translateY(-1px); filter: brightness(1.1); }
+
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+.row > * { flex: 1 1 140px; margin-bottom: 10px; }
+.row button { margin-bottom: 0; }
+
+.out pre {
+  background: #04040a;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #7dffb2;
+  overflow-x: auto;
+  max-height: 520px;
+  border: 1px solid #1a1a26;
+  }
